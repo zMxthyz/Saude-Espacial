@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+    <title>Nosso Conteúdo!</title>
+    
+    <link rel="stylesheet" href="conexion.css">
+</head>
+<body>
+    <div class="bg-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+
+    <header>
+        <div class="container">
+            <nav class="glass">
+                <div class="logo" onclick="showPage('home')">
+                    <div class="logo-icon">
+                        <img src="imagens/logo.png" alt="logo">
+                    </div>
+                    <span>Saúde Espacial</span>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html" class="active">Voltar a Página Inicial</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="hero glass">
+                    <div class="hero-image">
+                        <img src="imagens/conexion.jpg" alt="astronaut" />
+                    </div>
+                    <div class="hero-content">
+                        <h1>Nosso Conteúdo!</h1>
+                        <p>Aqui você encontra tudo o que preparamos sobre as viagens espaciais e os desafios para a saúde dos astronautas. Explore os temas disponíveis, conheça as principais doenças e riscos enfrentados no espaço, descubra as precauções adotadas pelas agências espaciais e entenda como a ciência busca garantir a segurança de cada missão. Escolha por onde começar e mergulhe no nosso conteúdo!</p>
+                        <a href="#content" class="cta-button">Descubra!</a>
+                    </div>
+                </section>
+
+                <section class="features" id="content">
+                    <a href="riscos-de-saude.html" class="btn">
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🧑‍🚀</div>
+                            <h3>Riscos à Saúde</h3>
+                            <p>Descubra os principais perigos que os astronautas enfrentam no espaço e como esses riscos afetam o corpo humano.</p>
+                        </div>
+                    </a>
+                    
+                    <a href="formacao.html" class="btn">
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🚀</div>
+                            <h3>Formação dos Astronautas</h3>
+                            <p>Conheça o intenso treinamento e a preparação necessária para que os astronautas estejam prontos para enfrentar o espaço com segurança.</p>
+                        </div>
+                    </a>
+
+                    <a href="agencias-formadoras.html" class="btn">
+                        <div class="feature-card glass">
+                            <div class="feature-icon">🏣</div>
+                            <h3>Agências formadoras</h3>
+                            <p>Conheça as principais agências espaciais do mundo e seu papel no treinamento e na segurança das tripulações.</p>
+                        </div>
+                    </a>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- SINGLE FOOTER -->
+    <div id="footer">
+        <div class="container">
+            <footer class="glass">
+                <div class="footer-content">
+                    <div class="footer-links">
+                        <a href="#">Sobre nós</a>
+                        <a href="#">Políticas de Privacidade</a>
+                        <a href="#">Termos de Serviço</a>
+                        <a href="#">Contato</a>
+                    </div>
+                    <div class="copyright">
+                        &copy; 2025. Todos os direitos reservados. Criado por Matheus Tavares & Vitor Leguri.
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+<script src="script-conexion.js"></script>
+</body>
+</html>
